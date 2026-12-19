@@ -18,7 +18,7 @@
   <Category>MediaApp:Video</Category>
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/LrdVje2.png</Icon>
+  <Icon>https://raw.githubusercontent.com/m0ngr31/unraid_ca/master/images/eplustv-icon.png</Icon>
   <PostArgs/>
   <CPUset/>
   <DonateText/>

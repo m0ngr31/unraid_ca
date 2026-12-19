@@ -16,7 +16,7 @@ OpenRA is a project that recreates and modernizes the classic Command &amp;amp; 
   <Category>GameServers:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/XWuhQ2h.png</Icon>
+  <Icon>https://raw.githubusercontent.com/m0ngr31/unraid_ca/master/images/openra-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

@@ -12,7 +12,7 @@
   <Overview>Opensource, self-hosted AI coding assistant</Overview>
   <Category>AI:</Category>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
-  <Icon>https://i.imgur.com/95GUyHf.png</Icon>
+  <Icon>https://raw.githubusercontent.com/m0ngr31/unraid_ca/master/images/my-tabby-icon.png</Icon>
   <ExtraParams>--runtime=nvidia</ExtraParams>
   <PostArgs>serve --model TabbyML/DeepseekCoder-6.7B --device cuda</PostArgs>
   <CPUset/>

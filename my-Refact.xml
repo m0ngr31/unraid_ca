@@ -12,7 +12,7 @@
   <Overview>Refact WebUI for fine-tuning and self-hosting of code models, that you can later use inside Refact plugins for code completion and chat.</Overview>
   <Category>AI:</Category>
   <WebUI>http://[IP]:[PORT:8008]/</WebUI>
-  <Icon>https://i.imgur.com/Q6SEUki.png</Icon>
+  <Icon>https://raw.githubusercontent.com/m0ngr31/unraid_ca/master/images/my-refact-icon.png</Icon>
   <ExtraParams>--runtime=nvidia</ExtraParams>
   <PostArgs/>
   <CPUset/>

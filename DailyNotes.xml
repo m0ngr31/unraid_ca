@@ -17,7 +17,7 @@ App for taking notes and tracking tasks on a daily basis.
   <Category>AI:Tools:Utilities</Category>
   <WebUI>http://[IP]:[PORT:5000]/</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/AI8bd73.png</Icon>
+  <Icon>https://raw.githubusercontent.com/m0ngr31/unraid_ca/master/images/dailynotes-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

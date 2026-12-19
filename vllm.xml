@@ -23,7 +23,7 @@
   <Category>AI:</Category>
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/oQcntuY.png</Icon>
+  <Icon>https://raw.githubusercontent.com/m0ngr31/unraid_ca/master/images/vllm-icon.png</Icon>
   <ExtraParams>--runtime=nvidia --ipc=host</ExtraParams>
   <PostArgs/>
   <CPUset/>

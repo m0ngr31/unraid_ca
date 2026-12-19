@@ -16,7 +16,7 @@ The Genmon project will monitor a backup generator that utilizes the Generac Con
   <Category>Home Automation</Category>
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/LqrD3CY.png</Icon>
+  <Icon>https://raw.githubusercontent.com/m0ngr31/unraid_ca/master/images/genmon-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
